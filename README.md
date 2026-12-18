@@ -3,11 +3,7 @@
 <h1 align="center">K.Lasya Priya</h1>
 <h3 align="center">ECE Graduate | Aspiring Software Developer</h3>
 
-<p align="center">
-  <a href="[YOUR_PORTFOLIO_URL](https://lasya-portfolio-hazel.vercel.app/)"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/k-lasya-priya-a16bb82a6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto: lasyapriya6024@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<p align="center">   <a href="https://lasya-portfolio-hazel.vercel.app/">     <img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge" alt="Portfolio">   </a>   <a href="https://www.linkedin.com/in/k-lasya-priya-a16bb82a6">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:lasyapriya6024@gmail.com">     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">   </a> </p>
 
 ## About
 
