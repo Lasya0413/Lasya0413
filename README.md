@@ -26,7 +26,7 @@
 
 ## Let's connect
 
-- Portfolio: [YOUR_PORTFOLIO_URL](https://lasya-portfolio-hazel.vercel.app/)
+- Portfolio: https://lasya-portfolio-hazel.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/k-lasya-priya-a16bb82a6
 - Email: lasyapriya604@gmail.com
 
